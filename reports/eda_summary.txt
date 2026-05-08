@@ -1,0 +1,1 @@
+[('employee', 36), ('agreement', 36), ('information', 30), ('company', 27), ('confidential', 21), ('shall', 17), ('article', 10), ('party', 9), ('disclose', 8), ('disclosure', 7), ('agree', 7), ('employment', 7), ('employer', 7), ('use', 7), ('law', 7), ('know', 6), ('parties', 6), ('provision', 6), ('invention', 6), ('write', 5)]
